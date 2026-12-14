@@ -1,0 +1,228 @@
+{
+  "generated": "2026-12-14T21:29:52.323056+00:00",
+  "raw_signals": 38,
+  "deduped_companies": 37,
+  "audience_pools": {
+    "general_swarm_intel": 708,
+    "executives": 252,
+    "portfolio_managers": 116,
+    "distributors": 74,
+    "angel_investors": 13
+  },
+  "playbooks_loaded": 27,
+  "top12": [
+    {
+      "company": "BRAND ENGAGEMENT NETWORK INC.",
+      "base": "BRAND ENGAGEMENT NETWORK INC",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "effective_score": 0.5348,
+      "rightness": "WATCH",
+      "age_days": 2.204,
+      "flags": [
+        "Item 3.01: exchange delisting notice"
+      ],
+      "playbook": "capitulation_prediction_engine",
+      "playbook_name": "Capitulation Prediction Engine",
+      "audience": "portfolio_managers",
+      "why": "exchange delisting notice \u2014 listing at risk, liquidity/stress event",
+      "amendments": 1
+    },
+    {
+      "company": "CELULARITY INC",
+      "base": "CELULARITY INC",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "effective_score": 0.5344,
+      "rightness": "WATCH",
+      "age_days": 2.208,
+      "flags": [
+        "Item 3.01: exchange delisting notice"
+      ],
+      "playbook": "capitulation_prediction_engine",
+      "playbook_name": "Capitulation Prediction Engine",
+      "audience": "portfolio_managers",
+      "why": "exchange delisting notice \u2014 listing at risk, liquidity/stress event",
+      "amendments": 0
+    },
+    {
+      "company": "MY SIZE, INC.",
+      "base": "MY SIZE, INC",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "effective_score": 0.5339,
+      "rightness": "WATCH",
+      "age_days": 2.211,
+      "flags": [
+        "Item 3.01: exchange delisting notice"
+      ],
+      "playbook": "capitulation_prediction_engine",
+      "playbook_name": "Capitulation Prediction Engine",
+      "audience": "portfolio_managers",
+      "why": "exchange delisting notice \u2014 listing at risk, liquidity/stress event",
+      "amendments": 0
+    },
+    {
+      "company": "KAIROS PHARMA, LTD.",
+      "base": "KAIROS PHARMA, LTD",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "effective_score": 0.5335,
+      "rightness": "WATCH",
+      "age_days": 2.215,
+      "flags": [
+        "Item 3.01: exchange delisting notice"
+      ],
+      "playbook": "capitulation_prediction_engine",
+      "playbook_name": "Capitulation Prediction Engine",
+      "audience": "portfolio_managers",
+      "why": "exchange delisting notice \u2014 listing at risk, liquidity/stress event",
+      "amendments": 0
+    },
+    {
+      "company": "VIVID SEATS INC.",
+      "base": "VIVID SEATS INC",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "effective_score": 0.5335,
+      "rightness": "WATCH",
+      "age_days": 2.215,
+      "flags": [
+        "Item 3.01: exchange delisting notice"
+      ],
+      "playbook": "capitulation_prediction_engine",
+      "playbook_name": "Capitulation Prediction Engine",
+      "audience": "portfolio_managers",
+      "why": "exchange delisting notice \u2014 listing at risk, liquidity/stress event",
+      "amendments": 0
+    },
+    {
+      "company": "NUBURU, INC.",
+      "base": "NUBURU, INC",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "effective_score": 0.5331,
+      "rightness": "WATCH",
+      "age_days": 2.218,
+      "flags": [
+        "Item 3.01: exchange delisting notice"
+      ],
+      "playbook": "capitulation_prediction_engine",
+      "playbook_name": "Capitulation Prediction Engine",
+      "audience": "portfolio_managers",
+      "why": "exchange delisting notice \u2014 listing at risk, liquidity/stress event",
+      "amendments": 0
+    },
+    {
+      "company": "ELAUWIT CONNECTION, INC.",
+      "base": "ELAUWIT CONNECTION, INC",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "effective_score": 0.533,
+      "rightness": "WATCH",
+      "age_days": 2.219,
+      "flags": [
+        "Item 3.01: exchange delisting notice",
+        "Item 5.02: executive / director departure"
+      ],
+      "playbook": "capitulation_prediction_engine",
+      "playbook_name": "Capitulation Prediction Engine",
+      "audience": "portfolio_managers",
+      "why": "exchange delisting notice \u2014 listing at risk, liquidity/stress event",
+      "amendments": 0
+    },
+    {
+      "company": "OLENOX INDUSTRIES INC.",
+      "base": "OLENOX INDUSTRIES INC",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "effective_score": 0.5322,
+      "rightness": "WATCH",
+      "age_days": 2.225,
+      "flags": [
+        "Item 3.01: exchange delisting notice"
+      ],
+      "playbook": "capitulation_prediction_engine",
+      "playbook_name": "Capitulation Prediction Engine",
+      "audience": "portfolio_managers",
+      "why": "exchange delisting notice \u2014 listing at risk, liquidity/stress event",
+      "amendments": 0
+    },
+    {
+      "company": "TEADS HOLDING CO.",
+      "base": "TEADS HOLDING CO",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "effective_score": 0.5299,
+      "rightness": "WATCH",
+      "age_days": 2.244,
+      "flags": [
+        "Item 3.01: exchange delisting notice"
+      ],
+      "playbook": "capitulation_prediction_engine",
+      "playbook_name": "Capitulation Prediction Engine",
+      "audience": "portfolio_managers",
+      "why": "exchange delisting notice \u2014 listing at risk, liquidity/stress event",
+      "amendments": 0
+    },
+    {
+      "company": "BIOFRONTERA INC.",
+      "base": "BIOFRONTERA INC",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "effective_score": 0.5297,
+      "rightness": "WATCH",
+      "age_days": 2.246,
+      "flags": [
+        "Item 3.01: exchange delisting notice"
+      ],
+      "playbook": "capitulation_prediction_engine",
+      "playbook_name": "Capitulation Prediction Engine",
+      "audience": "portfolio_managers",
+      "why": "exchange delisting notice \u2014 listing at risk, liquidity/stress event",
+      "amendments": 0
+    },
+    {
+      "company": "CALIDI BIOTHERAPEUTICS, INC.",
+      "base": "CALIDI BIOTHERAPEUTICS, INC",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "effective_score": 0.5297,
+      "rightness": "WATCH",
+      "age_days": 2.246,
+      "flags": [
+        "Item 3.01: exchange delisting notice"
+      ],
+      "playbook": "capitulation_prediction_engine",
+      "playbook_name": "Capitulation Prediction Engine",
+      "audience": "portfolio_managers",
+      "why": "exchange delisting notice \u2014 listing at risk, liquidity/stress event",
+      "amendments": 0
+    },
+    {
+      "company": "IMUNON, INC.",
+      "base": "IMUNON, INC",
+      "severity": "CRITICAL",
+      "confidence": 0.89,
+      "effective_score": 0.5297,
+      "rightness": "WATCH",
+      "age_days": 2.246,
+      "flags": [
+        "Item 3.01: exchange delisting notice"
+      ],
+      "playbook": "capitulation_prediction_engine",
+      "playbook_name": "Capitulation Prediction Engine",
+      "audience": "portfolio_managers",
+      "why": "exchange delisting notice \u2014 listing at risk, liquidity/stress event",
+      "amendments": 0
+    }
+  ],
+  "drafts": [
+    "brand_engagement_network_inc_draft.txt",
+    "celularity_inc_draft.txt",
+    "kairos_pharma_ltd_draft.txt",
+    "my_size_inc_draft.txt",
+    "nuburu_inc_draft.txt",
+    "vivid_seats_inc_draft.txt"
+  ]
+}

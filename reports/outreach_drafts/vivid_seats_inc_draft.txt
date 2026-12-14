@@ -1,0 +1,36 @@
+============================================================
+VIVID SEATS INC. -- DISTRESS SIGNAL BRIEF
+PREPARED BY: MIKE (via Distress Deal Desk)
+DATE: 2026-12-14
+STATUS: DRAFT -- HUMAN REVIEW BEFORE ANY SEND
+============================================================
+
+THE SITUATION -- WHAT I FOUND:
+SEC 8-K filings flag VIVID SEATS INC. for: Item 3.01: exchange delisting notice.
+Severity CRITICAL, confidence 0.89, effective score
+0.5335 after 72-hour decay (2.215 days old).
+
+That combination tells me something specific:
+Exchange delisting notice — listing at risk, liquidity/stress event.
+The window where this is a planning problem instead of a headline is short.
+
+THE SPECIFIC PROBLEM:
+Distress flags like this move faster than quarterly reviews.
+By the time it shows up in a portfolio report, the price of being
+early is gone -- and the price of being late is a delisting,
+an impairment, or a leadership vacuum.
+
+WHAT I BUILT:
+The Capitulation Prediction Engine (Market risk signals for capitulation timing.)
+Features: Institutional liquidity tracking; Sentiment-to-liquidity correlation; Time-to-capitulation forecasting.
+Pricing model: Per-forecast or enterprise access (60000 sats list).
+
+It watches exactly this class of signal so your team sees it
+while it is still a decision, not a post-mortem.
+
+============================================================
+THE ASK:
+20 minutes. I will walk your three most relevant flags from
+this week's desk board. No commitment, no advice -- telemetry
+and workflow only.
+============================================================
