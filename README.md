@@ -6,7 +6,7 @@ A new pipeline assembled entirely from existing pieces of the scout codebase:
 |---|---|---|
 | Detector | ChronoScouts SEC 8-K distress flags | `~/ChronoScouts` + `~/scout-swarm-20261213/reports/backtest_audit_refresh.json` |
 | Ranker | confidence × 72h decay effective score | scout-swarm Phase 5 audit |
-| Playbooks | Mrs-Higgins-SaaS scout product catalog (27) | `/storage/emulated/0/RECOVERY_ZONE/Mrs-Higgins-SaaS/saas_packages/` |
+| Playbooks | Mrs-Higgins-SaaS scout product catalog (27) | `/sdcard/RECOVERY_ZONE/Mrs-Higgins-SaaS/saas_packages/` |
 | Audiences | v2 audience tags (1,111 assets) | `~/scout-swarm-20261213/inventory/audience_tags.md` |
 | Pitch voice | Chew Plumbing outreach template | Pitch-Scouting-Reports (published) |
 

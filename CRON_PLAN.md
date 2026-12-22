@@ -2,7 +2,7 @@
 
 ## Job: `distress-deal-desk-6h` (ZeroClaw cron, shell)
 - **Schedule:** every 6 hours (`every_ms: 21600000`)
-- **Command:** `python3 /data/data/com.termux/files/home/distress-deal-desk-20261214/scripts/deal_desk.py`
+- **Command:** `python3 ~/distress-deal-desk-20261214/scripts/deal_desk.py`
 - **Writes:** ONLY inside this project (`reports/deal_briefs.md`, `reports/deal_desk.json`, `reports/outreach_drafts/*.txt`, `reports/REPORT.md`)
 - **Reads:** `~/scout-swarm-20261213/reports/backtest_audit_refresh.json`, `inventory/audience_tags.md`, Mrs-Higgins-SaaS playbook catalog (all read-only)
 - **Network:** none. **Sends:** none. Outreach drafts are human-review only — the cron never posts, emails, or publishes anything.
